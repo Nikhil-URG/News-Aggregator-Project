@@ -1,6 +1,2 @@
 # Ignore Kilo files
-.kilocode
-.specify
-specs
-project_structure.md
 .env
